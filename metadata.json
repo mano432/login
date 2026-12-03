@@ -1,0 +1,6 @@
+{
+  "name": "بوابة الدخول الآمن والتحقق من الهوية",
+  "description": "صفحة تسجيل دخول آمنة باللغة العربية مع كشف عنوان IP الحالي للمستخدم وشرح عملي لآليات التحقق من البيانات وتأمين الجلسات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
